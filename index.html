@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Surventure | Lifesteal SMP</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Surventure Logo">
+    <h2>Surventure</h2>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gamemodes">Gamemodes</a>
+    <a href="#staff">Staff</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <a href="https://discord.gg/f86EzcGVyY" target="_blank" class="discord-btn">
+    Join Discord
+  </a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div id="particles"></div>
+
+  <div class="hero-content">
+    <p class="tagline">MINECRAFT LIFESTEAL SERVER</p>
+
+    <h1>Welcome To <span>Surventure</span></h1>
+
+    <p class="hero-text">
+      Experience the ultimate Minecraft Lifesteal SMP.
+      Fight enemies, steal hearts, dominate PvP,
+      and survive in the world of Surventure.
+    </p>
+
+    <div class="hero-tags">
+      <span>&#10084; Lifesteal</span>
+      <span>&#9876; PvP</span>
+      <span>&#127757; SMP</span>
+      <span>&#128640; More Coming Soon</span>
+    </div>
+
+    <div class="ip-box">
+      <div class="ip-info">
+        <span class="label">IP</span>
+        <h3 id="server-ip">play.surventure.in</h3>
+      </div>
+
+      <button onclick="copyIP()" id="copy-btn">COPY</button>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="https://discord.gg/f86EzcGVyY" target="_blank" class="primary-btn">
+        Join Discord
+      </a>
+
+      <a href="#gamemodes" class="secondary-btn">
+        Explore Server
+      </a>
+    </div>
+
+    <div class="version-box">
+      Supports Minecraft
+      <span>1.8.9 &rarr; Latest</span>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-header">
+    <p>ABOUT SERVER</p>
+    <h2>Why Play Surventure?</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-card">
+      <h3>Competitive PvP</h3>
+      <p>
+        Fight enemies and dominate battles in
+        hardcore Lifesteal gameplay.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>Friendly Community</h3>
+      <p>
+        Join an active Minecraft community and
+        enjoy events with friends.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>Future Updates</h3>
+      <p>
+        More exciting gamemodes and features
+        are coming soon.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="gamemodes" id="gamemodes">
+  <div class="section-header">
+    <p>GAME MODES</p>
+    <h2>What We Offer</h2>
+  </div>
+
+  <div class="mode-grid">
+    <div class="mode-card active">
+      <div class="status online">ACTIVE</div>
+      <h3>&#10084; Lifesteal SMP</h3>
+      <p>
+        Kill players, steal hearts,
+        and survive against powerful enemies.
+      </p>
+    </div>
+
+    <div class="mode-card">
+      <div class="status">SOON</div>
+      <h3>&#9876; More Modes</h3>
+      <p>
+        Exciting new modes are currently
+        under development.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="staff" id="staff">
+  <div class="section-header">
+    <p>STAFF TEAM</p>
+    <h2>Meet Our Staff</h2>
+  </div>
+
+  <div class="staff-grid">
+    <div class="staff-card" data-staff="CADD" tabindex="0" role="button" aria-label="Open CADD staff profile">
+      <img src="https://mc-heads.net/head/CADD/200" class="staff-avatar" alt="CADD Minecraft head">
+      <h3>CADD</h3>
+      <span>Founder</span>
+    </div>
+
+    <div class="staff-card" data-staff="HOGAMER_" tabindex="0" role="button" aria-label="Open HOGAMER_ staff profile">
+      <img src="https://mc-heads.net/head/HOGAMER_/200" class="staff-avatar" alt="HOGAMER_ Minecraft head">
+      <h3>HOGAMER_</h3>
+      <span>CEO</span>
+    </div>
+
+    <div class="staff-card" data-staff="SB_29" tabindex="0" role="button" aria-label="Open SB_29 staff profile">
+      <img src="https://mc-heads.net/head/SB_29/200" class="staff-avatar" alt="SB_29 Minecraft head">
+      <h3>SB_29</h3>
+      <span>Sr.Admin</span>
+    </div>
+
+    <div class="staff-card" data-staff="MR_YENNIFER" tabindex="0" role="button" aria-label="Open MR_YENNIFER staff profile">
+      <img src="https://mc-heads.net/head/MR_YENNIFER/200" class="staff-avatar" alt="MR_YENNIFER Minecraft head">
+      <h3>MR_YENNIFER</h3>
+      <span>Admin</span>
+    </div>
+
+    <div class="staff-card" data-staff="CRYVEN" tabindex="0" role="button" aria-label="Open CRYVEN staff profile">
+      <img src="https://mc-heads.net/head/CRYVEN/200" class="staff-avatar" alt="CRYVEN Minecraft head">
+      <h3>CRYVEN</h3>
+      <span>Developer</span>
+    </div>
+
+    <div class="staff-card" data-staff="AARAV" tabindex="0" role="button" aria-label="Open AARAV staff profile">
+      <img src="https://mc-heads.net/head/AARAV/200" class="staff-avatar" alt="AARAV Minecraft head">
+      <h3>AARAV</h3>
+      <span>Mod</span>
+    </div>
+
+    <div class="staff-card" data-staff="OPARYAMAAN" tabindex="0" role="button" aria-label="Open OPARYAMAAN staff profile">
+      <img src="https://mc-heads.net/head/OPARYAMAAN/200" class="staff-avatar" alt="OPARYAMAAN Minecraft head">
+      <h3>OPARYAMAAN</h3>
+      <span>Mod</span>
+    </div>
+
+    <div class="staff-card" data-staff="MEHAK_PARI" tabindex="0" role="button" aria-label="Open MEHAK PARI staff profile">
+      <img src="https://mc-heads.net/head/MEHAK_PARI/200" class="staff-avatar" alt="MEHAK PARI Minecraft head">
+      <h3>MEHAK PARI</h3>
+      <span>Helper</span>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="section-header">
+    <p>QUESTIONS</p>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+
+  <div class="faq-container">
+    <div class="faq-item">
+      <h3>How can I join?</h3>
+      <p>
+        Add
+        <strong>play.surventure.in</strong>
+        in multiplayer server list.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Which versions supported?</h3>
+      <p>
+        We support Minecraft
+        1.8.9 to latest version.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Is server free?</h3>
+      <p>
+        Yes, Surventure is completely
+        free to play.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="discord-section">
+  <h2>Join The Community</h2>
+
+  <p>
+    Become part of Surventure and
+    play with thousands of players.
+  </p>
+
+  <a href="https://discord.gg/f86EzcGVyY" target="_blank">
+    Join Discord
+  </a>
+</section>
+
+<div class="staff-modal" id="staff-modal" aria-hidden="true">
+  <div class="staff-modal-backdrop" data-close-modal></div>
+
+  <article class="staff-profile" role="dialog" aria-modal="true" aria-labelledby="modal-staff-name">
+    <button class="modal-close" type="button" aria-label="Close staff profile" data-close-modal>
+      &times;
+    </button>
+
+    <div class="modal-sparks" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="skin-panel">
+      <canvas id="skin-viewer" width="280" height="340"></canvas>
+      <div class="skin-glow"></div>
+    </div>
+
+    <div class="profile-panel">
+      <p class="profile-kicker">SURVENTURE STAFF</p>
+      <h2 id="modal-staff-name">Staff Name</h2>
+      <span id="modal-staff-role" class="modal-rank">Role</span>
+
+      <p id="modal-staff-description" class="profile-description"></p>
+
+      <div class="profile-details">
+        <div>
+          <span>Role:</span>
+          <strong id="modal-detail-role"></strong>
+        </div>
+
+        <div>
+          <span>Experience:</span>
+          <strong id="modal-experience"></strong>
+        </div>
+
+        <div>
+          <span>Specialty:</span>
+          <strong id="modal-specialty"></strong>
+        </div>
+      </div>
+
+    </div>
+  </article>
+</div>
+
+<footer>
+  <h3>Surventure</h3>
+
+  <p>
+    &copy; 2026 Surventure.
+    All Rights Reserved.
+  </p>
+
+  <span>play.surventure.in</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/skinview3d@3.1.0/bundles/skinview3d.bundle.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
