@@ -5,7 +5,7 @@ function copyIP() {
 
     const markCopied = () => {
         button.innerText = "Copied!";
-        button.style.background = "linear-gradient(135deg, #7ee128, #e49a28)";
+        button.style.background = "linear-gradient(135deg, #ff8fb7, #f3b447)";
 
         setTimeout(() => {
             button.innerText = originalText;
@@ -64,7 +64,7 @@ const observer = new IntersectionObserver(
 );
 
 const hiddenElements = document.querySelectorAll(
-    ".about-card, .mode-card, .staff-card, .faq-item"
+    ".announcement-copy, .spawn-showcase, .about-card, .mode-card, .staff-card, .faq-item"
 );
 
 hiddenElements.forEach(el => {
@@ -111,65 +111,57 @@ const staffProfiles = {
         name: "CADD",
         role: "Founder",
         minecraft: "CADD",
-        description: "Founder of Surventure. Handles server management, updates, and long-term vision.",
-        experience: "3+ years",
-        specialty: "Management & Vision"
+        description: "Founder of Surventure SMP 2.0. Leads the server vision, direction, and Season 1 comeback.",
+        experience: "Founder",
+        specialty: "Vision & Leadership"
     },
     HOGAMER_: {
         name: "HOGAMER_",
         role: "CEO",
         minecraft: "HOGAMER_",
-        description: "Handles server promotion, growth, and community reach.",
-        experience: "2+ years",
-        specialty: "Promotion & Growth"
+        description: "CEO of Surventure. Handles growth, community reach, and the public face of the server.",
+        experience: "CEO",
+        specialty: "Growth & Community"
     },
     SB_29: {
         name: "SB_29",
-        role: "Sr. Admin",
+        role: "Manager",
         minecraft: "SB_29",
-        description: "Handles moderation, player reports, server management.",
-        experience: "2+ years",
-        specialty: "PvP & Admin"
+        description: "Manager for Surventure SMP 2.0. Keeps staff coordination and server operations moving.",
+        experience: "Manager",
+        specialty: "Operations & Reports"
     },
-    MR_YENNIFER: {
-        name: "MR_YENNIFER",
-        role: "Admin",
-        minecraft: "MR_YENNIFER",
-        description: "Helps moderate players and maintain server discipline.",
-        experience: "1+ year",
-        specialty: "Discipline & Reports"
+    cryven: {
+        name: "cryven",
+        role: "Sr. Admin",
+        minecraft: "cryven",
+        description: "Senior admin for Season 1. Handles discipline, reports, and smooth day-to-day gameplay.",
+        experience: "Sr. Admin",
+        specialty: "Moderation & Discipline"
     },
-    CRYVEN: {
-        name: "CRYVEN",
+    KING_FLIKII: {
+        name: "KING_FLIKII",
         role: "Developer",
-        minecraft: "CRYVEN",
-        description: "Develops server systems, plugins, and technical features.",
-        experience: "2+ years",
+        minecraft: "qbedwars",
+        description: "Developer for Surventure. Builds systems, fixes issues, and supports custom Season 1 features.",
+        experience: "Developer",
         specialty: "Plugins & Systems"
     },
-    AARAV: {
-        name: "AARAV",
-        role: "Mod",
-        minecraft: "AARAV",
-        description: "Moderates gameplay and assists players.",
-        experience: "1+ year",
-        specialty: "Gameplay Support"
+    Cutelier_: {
+        name: "Cutelier_",
+        role: "Moderator",
+        minecraft: "Cutelier_",
+        description: "Moderator for Surventure SMP 2.0. Helps players and keeps the Lifesteal chaos fair.",
+        experience: "Moderator",
+        specialty: "Player Support"
     },
-    OPARYAMAAN: {
-        name: "OPARYAMAAN",
-        role: "Mod",
-        minecraft: "OPARYAMAAN",
-        description: "Community moderator and player support.",
-        experience: "1+ year",
-        specialty: "Community Support"
-    },
-    MEHAK_PARI: {
-        name: "MEHAK PARI",
-        role: "Helper",
-        minecraft: "MEHAK_PARI",
-        description: "Helps new players and answers questions.",
-        experience: "6+ months",
-        specialty: "New Player Help"
+    thechossssss: {
+        name: "thechossssss",
+        role: "Moderator",
+        minecraft: "thechossssss",
+        description: "Moderator for the Surventure Fam. Supports reports, rule enforcement, and player issues.",
+        experience: "Moderator",
+        specialty: "Reports & Support"
     }
 };
 
