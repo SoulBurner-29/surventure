@@ -131,22 +131,6 @@ const staffProfiles = {
         experience: "Manager",
         specialty: "Operations & Reports"
     },
-    cryven: {
-        name: "cryven",
-        role: "Sr. Admin",
-        minecraft: "cryven",
-        description: "Senior admin for Season 1. Handles discipline, reports, and smooth day-to-day gameplay.",
-        experience: "Sr. Admin",
-        specialty: "Moderation & Discipline"
-    },
-    KING_FLIKII: {
-        name: "KING_FLIKII",
-        role: "Developer",
-        minecraft: "qbedwars",
-        description: "Developer for Surventure. Builds systems, fixes issues, and supports custom Season 1 features.",
-        experience: "Developer",
-        specialty: "Plugins & Systems"
-    },
     Cutelier_: {
         name: "Cutelier_",
         role: "Moderator",
@@ -154,14 +138,6 @@ const staffProfiles = {
         description: "Moderator for Surventure SMP 2.0. Helps players and keeps the Lifesteal chaos fair.",
         experience: "Moderator",
         specialty: "Player Support"
-    },
-    thechossssss: {
-        name: "thechossssss",
-        role: "Moderator",
-        minecraft: "thechossssss",
-        description: "Moderator for the Surventure Fam. Supports reports, rule enforcement, and player issues.",
-        experience: "Moderator",
-        specialty: "Reports & Support"
     }
 };
 

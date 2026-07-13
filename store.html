@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Surventure Store | Ranks & Crates</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="store-page">
+
+<header class="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Surventure Logo">
+    <h2>Surventure</h2>
+  </div>
+
+  <nav>
+    <a href="index.html#home">Home</a>
+    <a href="index.html#gamemodes">Features</a>
+    <a href="store.html" class="active">Store</a>
+    <a href="index.html#staff">Staff</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+
+  <a href="https://discord.gg/f86EzcGVyY" target="_blank" class="discord-btn">
+    Join Discord
+  </a>
+</header>
+
+<main>
+  <section class="store-hero">
+    <div class="store-hero-bg"></div>
+    <div id="store-particles"></div>
+
+    <div class="store-hero-content">
+      <p class="tagline sale-kicker">LIMITED TIME DISCOUNT</p>
+      <h1>Mega Rank Sale Is Live</h1>
+      <p class="hero-text">
+        Grab Season 1 ranks at discounted prices before the offer ends.
+        Panda is the strongest rank, followed by Shogun, Mythic, Sakura, and Titan.
+      </p>
+
+      <div class="discount-ribbon" aria-label="Current store discount">
+        <span>SALE</span>
+        <strong>Up to 57% off ranks</strong>
+        <span>LIVE</span>
+      </div>
+
+      <div class="ip-box store-ip-box">
+        <div class="ip-info">
+          <span class="label">IP</span>
+          <h3 id="server-ip">play.surventure.in</h3>
+        </div>
+
+        <button type="button" id="copy-store-ip">COPY</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="store-shell" id="packages">
+    <div class="section-header">
+      <p>SERVER STORE</p>
+      <h2>Discounted Rank Deals</h2>
+    </div>
+
+    <div class="store-toolbar" aria-label="Store filters">
+      <button class="store-filter is-active" type="button" data-filter="all">All</button>
+      <button class="store-filter" type="button" data-filter="rank">Ranks</button>
+      <button class="store-filter" type="button" data-filter="crate">Crates</button>
+      <button class="store-filter" type="button" data-filter="boost">Boosts</button>
+    </div>
+
+    <div class="store-layout">
+      <div class="store-products" id="store-products" aria-live="polite"></div>
+
+      <aside class="store-cart" aria-labelledby="cart-title">
+        <div class="cart-header">
+          <div>
+            <p>YOUR CART</p>
+            <h3 id="cart-title">Ready For Checkout</h3>
+          </div>
+          <span id="cart-count">0</span>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+          <p class="empty-cart">No packages selected yet.</p>
+        </div>
+
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cart-total">Rs 0</strong>
+        </div>
+
+        <label class="ign-field" for="minecraft-name">Minecraft Username</label>
+        <input id="minecraft-name" type="text" placeholder="Your IGN" maxlength="16" autocomplete="off">
+
+        <button class="checkout-btn" type="button" id="checkout-btn">Checkout On Discord</button>
+        <p class="cart-note">Payments and delivery are handled by staff through Discord.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="rank-preview" id="rank-preview">
+    <div class="preview-copy">
+      <p class="tagline">LIVE PREVIEW</p>
+      <h2 id="preview-title">Panda Rank</h2>
+      <p id="preview-description">
+        The top Surventure rank with the strongest Season 1 perks, premium cosmetics, and the best store value.
+      </p>
+
+      <div class="preview-stats">
+        <div>
+          <span>Price</span>
+          <strong id="preview-price">Rs 399</strong>
+        </div>
+        <div>
+          <span>Type</span>
+          <strong id="preview-type">Rank</strong>
+        </div>
+        <div>
+          <span>Deal</span>
+          <strong id="preview-deal">56% OFF</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-card" id="kit-preview">
+      <div class="minecraft-card">
+        <span id="preview-badge">PANDA</span>
+        <img src="logo.png" alt="">
+        <h3 id="preview-name">Panda</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="store-faq">
+    <div class="section-header">
+      <p>HELP</p>
+      <h2>Store Questions</h2>
+    </div>
+
+    <div class="faq-container">
+      <div class="faq-item">
+        <h3>How do I receive my rank?</h3>
+        <p>After checkout, send your Minecraft username and payment proof in Discord. Staff will deliver it in-game.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Are ranks permanent?</h3>
+        <p>Rank duration depends on the current Season 1 store rules. Ask staff before purchasing if you need confirmation.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I upgrade later?</h3>
+        <p>Yes. Choose a higher rank and contact staff on Discord to confirm upgrade pricing.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I get Media rank?</h3>
+        <p>Media rank requires approval. Open a support ticket on Discord and staff will review your creator profile.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="store-popup" id="store-popup" aria-hidden="true">
+  <div class="store-popup-backdrop" data-popup-close></div>
+
+  <article class="store-popup-card" role="dialog" aria-modal="true" aria-labelledby="store-popup-title">
+    <button class="store-popup-close" type="button" aria-label="Close sale popup" data-popup-close>&times;</button>
+
+    <div class="popup-sale-mark">SALE</div>
+    <p class="tagline">LIMITED TIME OFFER</p>
+    <h2 id="store-popup-title">Mega Rank Discount</h2>
+    <p>
+      Panda, Shogun, Mythic, Sakura, and Titan ranks are live with huge Season 1 discounts.
+    </p>
+
+    <div class="popup-deal-row">
+      <span>Up to</span>
+      <strong>57% OFF</strong>
+      <span>Ranks</span>
+    </div>
+
+    <button class="popup-shop-btn" type="button" id="popup-shop-btn">View Deals</button>
+  </article>
+</div>
+
+<footer>
+  <h3>Surventure SMP 2.0</h3>
+  <p>&copy; 2026 Surventure. All Rights Reserved.</p>
+  <span>Season 1 Store | play.surventure.in</span>
+</footer>
+
+<script src="store.js"></script>
+
+</body>
+</html>
